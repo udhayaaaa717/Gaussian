@@ -1,26 +1,30 @@
-# Gaussian Elimination
+
+# GAUSSIAN-ELIMINATION
 
 ## AIM:
-To write a program to find the solution of a matrix using Gaussian Elimination.
+To write a Python program to find the solution of a matrix using Gaussian Elimination.
 
-## Equipments Required:
+## Equipment Required:
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
-## Algorithm
-1. Write a Python program for the problem.
-2. Import the numpy library.
-3. Apply Gaussian elimination to solve the matrix.
-4.. Run the program.
+## Algorithm:
+
+**Step 1:** Write a Python program for the problem.
+
+**Step 2:** Import the NumPy library.
+
+**Step 3:** Apply Gaussian Elimination to solve the matrix.
+
+**Step 4:** Run the program and display the solution.
 
 ## Program:
-```
-/*
-Program to find the solution of a matrix using Gaussian Elimination.
-Developed by: Udhaya dharshini 
-RegisterNumber: 212225230288
-*/
-```
+
+```python
+# Program to find the solution of a matrix using Gaussian Elimination.
+# Developed by: UDHAYA DHARSHINI T
+# Register Number: 212225230288
+
 import numpy as np
 import sys
 
@@ -50,7 +54,7 @@ for i in range(n-2, -1, -1):
 
 for i in range(n):
     print('X%d = %0.2f' % (i, x[i]), end=' ')
-    ```
+```
 
 ## Output:
 ![gaussian elimination]()
